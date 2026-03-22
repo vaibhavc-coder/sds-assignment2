@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  transition: background 0.3s ease;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+body.dark {
+  background: #222;
+  color: #eee;
+}
+
+#stroke {
+    width: 100%;
+}
+
+label {
+    font-weight: 200;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 15px;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background: brown;
+  border-right: 2px solid #333;
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .toolbar {
+    flex-direction: row;
+    border-right: none;
+    border-bottom: 2px solid #333;
+    overflow-x: auto; /* scroll if buttons overflow */
+    color: brown;
+  }
+
+  canvas {
+    flex: 1;
+    width: 100%;
+    height: calc(100vh - 60px); /* leave space for toolbar */
+  }
+}
+
+button {
+  padding: 10px;
+  border-radius: 4px;
+  border-color: black;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #bdb6b6;
+}
+
+
+
+canvas {
+  flex: 1;
+  background: white;
+  border: none;
+}
+
+body.dark canvas {
+  flex: 1;
+  background: black;
+  border: none;
+}
